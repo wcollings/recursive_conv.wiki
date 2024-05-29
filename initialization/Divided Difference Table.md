@@ -1,0 +1,1 @@
+Rather than analytically taking derivatives, we can evaluate the function at some number of points, and then use a divided difference table. It's not as robust as a newton method or something like that but it should be good enough for this?
