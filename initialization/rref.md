@@ -23,6 +23,8 @@ algo basics:
 
 # example
 
+(the following is before I rearranged the matrix, it could use an update where the right rows are done in the right order)
+
 $$
 \left[
 \begin{array}{ccc|c}
@@ -100,7 +102,6 @@ x_2 & \rightarrow & c_0\\
 $$
 
 and then rearrange the matrix accordingly
-(the following is before I rearranged the matrix, it could use an update where the right rows are done in the right order)
 
 Row $r_0$:
 
