@@ -1,1 +1,0 @@
-We need to take the roots of a quartic, which does have solutions however they all look less than fun. 
