@@ -34,7 +34,7 @@ a_1 & = & c_1 + c_0b_1\\
 a_2 & = & c_2 + c_1b_1 + c_0b_2\\
 0 & = & c_3 + c_2b_1 + c_1b_2 + c_0b_3\\
 0 & = & c_4 + c_3b_1 + c_2b_2 + c_0b_2\\
-0 & = & c_5 + c_4b_1 + c_3b_2 + c_2b_3
+0 & = & c_5 + c_4b_1 + c_3b_2 + c_2b_3\\
 \end{array}
 $$
 
@@ -43,37 +43,28 @@ Then you just solve that system of equations, first for $b_i$, then back substit
 For a fit $P_{3,4}$, this looks like solving:
 
 $$
-\left(
 \begin{array}{cccc}
 c_3 & c_2 & c_1 & c_0\\
 c_4 & c_3 & c_2 & c_1\\
 c_5 & c_4 & c_3 & c_2\\
 c_6 & c_5 & c_4 & c_3
 \end{array}
-\right)
-
-\left(
 \begin{array}{c}
 b_1\\
 b_2\\
 b_3\\
 b_4\\
 \end{array}
-\right)
-
 =
-
-\left(
 \begin{array}{c}
 -c_4\\
 -c_5\\
 -c_6\\
 -c_7
 \end{array}
-\right)
 $$
 
-(smush them and [[rref]], as usual)
+(smush them and rref, as usual)
 for the $b$ vector, then multiplying out
 
 $$
