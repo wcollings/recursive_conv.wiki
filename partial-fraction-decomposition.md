@@ -5,7 +5,7 @@ $$
 f(t)=\frac{a_0+a_1t+a_2t^2+a_3t^3}{b_0+b_1t+b_2t^2+b_3t^3+b_4t^4}
 $$
 
-We then split the denominator into its [roots](Roots of a Polynomial):
+We then split the denominator into its [roots](https://github.com/wcollings/recursive_conv/wiki/Roots-of-a-polynomial):
 
 $$
 f(t)=\frac{a_0+a_1t+a_2t^2+a_3t^3}{(t-z_0)(t-z_1)(t-z_2)(t-z_3)}
