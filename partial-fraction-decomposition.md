@@ -48,6 +48,7 @@ D\\
 \end{array}
 \right]
 $$
+
 Then:
 
 $$
