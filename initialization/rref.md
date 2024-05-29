@@ -22,6 +22,7 @@ algo basics:
 
 
 # example
+
 $$
 \left[
 \begin{array}{ccc|c}
@@ -33,6 +34,7 @@ $$
 $$
 
 For this, we sort it to
+
 $$
 arr=
 \left[
@@ -96,10 +98,12 @@ x_1 & \rightarrow & c_1\\
 x_2 & \rightarrow & c_0\\
 \end{array}
 $$
+
 and then rearrange the matrix accordingly
 (the following is before I rearranged the matrix, it could use an update where the right rows are done in the right order)
 
 Row $r_0$:
+
 $$
 \left[
 \begin{array}{ccc|c}
@@ -123,6 +127,7 @@ $$
 \end{array}
 \right]
 $$
+
 _row 2 doesn't need to be scaled_
 
 Row $r_1$:
@@ -139,6 +144,7 @@ $$
 $$
 \left(26r_0-2r_1\right) \rightarrow r_0
 $$
+
 $$
 \left[
 \begin{array}{ccc|c}
@@ -164,6 +170,7 @@ $$
 $$
  
  Row $r_2$:
+
 $$
 \left[
 \begin{array}{ccc|c}
@@ -186,6 +193,7 @@ $$
 \end{array}
 \right]
 $$
+
 $$
 \left(345r_0+186r_2\right) \rightarrow r_0
 $$
