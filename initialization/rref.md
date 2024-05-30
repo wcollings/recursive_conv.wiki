@@ -23,7 +23,7 @@ algo basics:
 
 # example
 
-(the following is before I rearranged the matrix, it could use an update where the right rows are done in the right order)
+(the following is before I rearranged the matrix, so note that the row designations are incorrect now. The numbers are all the same, just which row is which is wrong)
 
 $$
 \left[
