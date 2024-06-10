@@ -1,3 +1,9 @@
+
+> [! status-inprog] status
+> assigned to #Sam for her first task, 29 May
+
+
+
 algo basics:
 
 1. choose pivots
@@ -97,7 +103,6 @@ x_2 & \rightarrow & c_0\\
 \end{array}
 $$
 and then rearrange the matrix accordingly
-(the following is before I rearranged the matrix, it could use an update where the right rows are done in the right order)
 
 Row $r_0$:
 $$
@@ -110,7 +115,7 @@ $$
 \right]
 $$
 $$
-\left(4r_1-r_0\right) \rightarrow r_1
+\left(3r_1+12r_0\right) \rightarrow r_1
 $$
 
 
@@ -118,83 +123,77 @@ $$
 \left[
 \begin{array}{ccc|c}
 -12 & 3 & 0 & 7\\
-11 & 26 & 0 & 19 \\
+0 & 93 & 12 & 93\\
 1 & 2 & 4 & 5\\
 \end{array}
 \right]
 $$
-_row 2 doesn't need to be scaled_
+
+$$
+(12r_2 + r_0) \rightarrow r_2
+$$
+$$
+\left[
+\begin{array}{ccc|c}
+-12 & 3 & 0 & 7\\
+0 & 93 & 12 & 93\\
+0 & 27 & 48 & 67\\
+\end{array}
+\right]
+$$
 
 Row $r_1$:
 
 $$
-\left[
-\begin{array}{ccc|c}
--12 & 3 & 0 & 7\\
-11 & 26 & 0 & 19 \\
-1 & 2 & 4 & 5\\
-\end{array}
-\right]
-$$
-$$
-\left(26r_0-2r_1\right) \rightarrow r_0
+\left(96r_0-3r_1\right) \rightarrow r_0
 $$
 $$
 \left[
 \begin{array}{ccc|c}
--12 & 3 & 0 & 7\\
-11 & 26 & 0 & 19 \\
-4 & 0 & 104 & 92 \\
+-1116 & 0 & -36 & 372\\
+0 & 93 & 12 & 93\\
+0 & 27 & 48 & 67\\
 \end{array}
 \right]
 $$
 
 $$
-\left(26r_2-3r_1\right) \rightarrow r_2
+\left(93r_2-27r_1\right) \rightarrow r_2
 $$
 
 $$
 \left[
 \begin{array}{ccc|c}
--345 & 0 & 0 & 125\\
-11 & 26 & 0 & 19 \\
-4 & 0 & 104 & 92 \\
+-1116 & 0 & -36 & 372\\
+0 & 93 & 12 & 93\\
+0 & 0 & 4140 & 3720 \\
 \end{array}
 \right]
 $$
  
  Row $r_2$:
-$$
-\left[
-\begin{array}{ccc|c}
--345 & 0 & 0 & 125\\
-11 & 26 & 0 & 19 \\
-4 & 0 & 104 & 92 \\
-\end{array}
-\right]
-$$
 
 $$
-\left(345r_1+11r_2\right) \rightarrow r_1
+\left(4140r_0+36r_2\right) \rightarrow r_0
 $$
 $$
 \left[
 \begin{array}{ccc|c}
--345 & 0 & 0 & 125\\
-0 & 8970 & 0 & 7930 \\
-4 & 0 & 104 & 92 \\
+-4620240 & 0 & 0 & 1674000\\
+0 & 93 & 12 & 93\\
+0 & 0 & 4140 & 3720 \\
 \end{array}
 \right]
 $$
 $$
-\left(345r_0+186r_2\right) \rightarrow r_0
+\left(4140r_1-12r_2\right) \rightarrow r_1
 $$
 $$
 \left[
 \begin{array}{ccc|c}
--345 & 0 & 0 & 125\\
-0 & 8970 & 0 & 7930 \\
-0 & 0 & 35880 & 32240 \\
+-4620240 & 0 & 0 & 1674000\\
+0 & 385020 & 0 & 340380\\
+0 & 0 & 4140 & 3720 \\
 \end{array}
 \right]
 $$
