@@ -28,6 +28,9 @@ algo basics:
 
 
 # example
+
+(the following is before I rearranged the matrix, so note that the row designations are incorrect now. The numbers are all the same, just which row is which is wrong)
+
 $$
 \left[
 \begin{array}{ccc|c}
@@ -39,6 +42,7 @@ $$
 $$
 
 For this, we sort it to
+
 $$
 arr=
 \left[
@@ -102,9 +106,11 @@ x_1 & \rightarrow & c_1\\
 x_2 & \rightarrow & c_0\\
 \end{array}
 $$
+
 and then rearrange the matrix accordingly
 
 Row $r_0$:
+
 $$
 \left[
 \begin{array}{ccc|c}
@@ -147,6 +153,7 @@ Row $r_1$:
 $$
 \left(96r_0-3r_1\right) \rightarrow r_0
 $$
+
 $$
 \left[
 \begin{array}{ccc|c}
@@ -185,6 +192,7 @@ $$
 \end{array}
 \right]
 $$
+
 $$
 \left(4140r_1-12r_2\right) \rightarrow r_1
 $$
