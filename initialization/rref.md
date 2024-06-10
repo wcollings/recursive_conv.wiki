@@ -183,6 +183,7 @@ $$
 $$
 \left(4140r_0+36r_2\right) \rightarrow r_0
 $$
+
 $$
 \left[
 \begin{array}{ccc|c}
@@ -196,6 +197,7 @@ $$
 $$
 \left(4140r_1-12r_2\right) \rightarrow r_1
 $$
+
 $$
 \left[
 \begin{array}{ccc|c}
