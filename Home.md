@@ -9,3 +9,5 @@ Basic workflow is as follows:
 - [ ] pade: create fit
 - [ ] pfd
 - [ ] root finding
+
+Please see the [[styleguide]]!
