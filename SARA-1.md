@@ -62,8 +62,8 @@ In our case, $y=v_L$ , and $x=\frac{d i_L}{dt}$
 	- Because $\Delta_n$ was a constant, the values of $\overrightarrow{q}$ were able to be calculated ahead of time as constants. Can we get away with just recalculating them at each time step instead? Is that a good enough compromise?
 - Where does the $K_0$ term ($\mathcal{L}\\{K_0\\}=K_0\delta[n]$) go?
 - This works if our equation is in the form given at the top. However that's not always the case - our resistance is:
-$$
+```math
 	R(s) = A\exp(-C(s-s_0))+B\rightarrow
 r(t) = \frac{A}{\exp(Cs_0)}\delta(t+Cs_0) + B\delta(t)
-$$
+```
 - Is there a good way to represent both of those in code? I think it may just have to be different functions entirely...
