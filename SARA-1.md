@@ -2,9 +2,11 @@
 # Givens
 
 ## H(s)
-$$
+
+```math
 H(s)=K_0 + \sum_{i=1}^{I_1} \frac{K_i}{s-\sigma_i} + \sum_{i=I_1}^{I} \frac{K_i}{s-\alpha_i} + \frac{K_i^*}{s-\alpha_i^*}
-$$
+```
+
 ($z^*$ is the complex conjugate of $z$, i.e. if $z=a+jb$, then $z^*=a-jb$)
 ## $I_1$
  - the last index of at which $K$ (see below) is real. 
@@ -28,27 +30,30 @@ $$
 
 ## $\zeta$
 - Time normalized coefficient for $\sigma$
-$$\zeta_i = \begin{cases}
+```math
+\zeta_i = \begin{cases}
 -\sigma_i\Delta_n & i=1,\dots I_1 \\
 -\alpha_i\Delta_n & i=I_1+1,\dots I
 \end{cases}
-$$
+```
 # To find
 ## $\overrightarrow{q}$
  - Calculated coefficients from table VI (in paper)
 ## $\overrightarrow{y}[n]$
 - Represents the output (as cached and as needed). For the real components,
-$$y_i[n] = \Phi_{i,n}y_i[n-1] + K_i \sum_{l=1}^{R_2}q_{l,i}x[n-l]$$
+```math
+y_i[n] = \Phi_{i,n}y_i[n-1] + K_i \sum_{l=1}^{R_2}q_{l,i}x[n-l]
+
 - for the complex components:
-$$
+```math
 	w_i[n] = \Phi_{i,n} w_i[n-1] + K_i \sum_{l=1}^{R_2}q_{l,i}x[x-l]
-$$
-$$
+```
+```math
 	w_i^*[n] = \Phi_{i,n}^* w_i^*[n-1] + K_i^* \sum_{l=1}^{R_2}q_{l,i}^*x[x-l]
-$$
-$$
+```
+```math
 y_i[n] = w_i[n] + w_i^*[n]
-$$
+```
 In our case, $y=v_L$ , and $x=\frac{d i_L}{dt}$
 
 # Questions
