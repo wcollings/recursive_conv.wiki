@@ -7,7 +7,7 @@
 H(s)=K_0 + \sum_{i=1}^{I_1} \frac{K_i}{s-\sigma_i} + \sum_{i=I_1}^{I} \frac{K_i}{s-\alpha_i} + \frac{K_i^*}{s-\alpha_i^*}
 ```
 
-($z^*$ is the complex conjugate of $z$, i.e. if $z=a+jb$, then $z^*=a-jb$)
+($z^\*$ is the complex conjugate of $z$, i.e. if $z=a+jb$, then $z^*=a-jb$)
 ## $I_1$
  - the last index of at which $K$ (see below) is real. 
 ## $\overrightarrow{K}$ 
