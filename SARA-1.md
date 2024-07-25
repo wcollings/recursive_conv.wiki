@@ -60,7 +60,7 @@ In our case, $y=v_L$ , and $x=\frac{d i_L}{dt}$
 # Questions
 - In the paper, $\Delta_n$ is only considered as a constant. If that's not the case (it's not for most actual simulators), what does that invalidate?
 	- Because $\Delta_n$ was a constant, the values of $\overrightarrow{q}$ were able to be calculated ahead of time as constants. Can we get away with just recalculating them at each time step instead? Is that a good enough compromise?
-- Where does the $K_0$ term ($\mathcal{L}\{K_0\}=K_0\delta[n]$) go?
+- Where does the $K_0$ term ($\mathcal{L}\\{K_0\\}=K_0\delta[n]$) go?
 - This works if our equation is in the form given at the top. However that's not always the case - our resistance is:
 $$
 	R(s) = A\exp(-C(s-s_0))+B\rightarrow
