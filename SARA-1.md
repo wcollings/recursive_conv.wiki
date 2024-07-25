@@ -42,7 +42,8 @@ $$
 ## $\overrightarrow{y}[n]$
 - Represents the output (as cached and as needed). For the real components,
 ```math
-y_i[n] = \Phi_{i,n}y_i[n-1] + K_i \sum_{l=1}^{R_2}q_{l,i}x[n-l]
+y_i[n] = \Phi_{i,n}y_i[n-1] + K_i \sum_{l=1}^{R_2}q_{l,i}x[n-l
+```
 
 - for the complex components:
 ```math
