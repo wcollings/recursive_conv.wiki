@@ -54,7 +54,8 @@ y_i[n] = \Phi_{i,n}y_i[n-1] + K_i \sum_{l=1}^{R_2}q_{l,i}x[n-l
 ```math
 y_i[n] = w_i[n] + w_i^*[n]
 ```
-In our case, $y=v_L$ , and $x=\frac{d i_L}{dt}$
+
+At each time step, you update $y_i$ as needed, cache what needs to be cached, and return the output
 
 # Data structures
 We need to store the following information:
