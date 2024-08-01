@@ -42,38 +42,44 @@ Then you just solve that system of equations, first for $b_i$, then back substit
 
 For a fit $P_{3,4}$, this looks like solving:
 
-$$
+```math
+\left[
 \begin{array}{cccc}
 c_3 & c_2 & c_1 & c_0\\
 c_4 & c_3 & c_2 & c_1\\
 c_5 & c_4 & c_3 & c_2\\
 c_6 & c_5 & c_4 & c_3
 \end{array}
+\right]
+\left[
 \begin{array}{c}
 b_1\\
 b_2\\
 b_3\\
-b_4\\
+b_4
 \end{array}
+\right]
 =
+\left[
 \begin{array}{c}
 -c_4\\
 -c_5\\
 -c_6\\
 -c_7
 \end{array}
-$$
+\right]
+```
 
 (smush them and rref, as usual)
 for the $b$ vector, then multiplying out
 
-$$
+```math
 \left[
 \begin{array}{cccc}
 c_0 & 0   & 0   & 0\\
 c_1 & c_0 & 0   & 0\\
 c_2 & c_1 & c_0 & 0 \\
-c_3 & c_2 & c_1 & c_0\\
+c_3 & c_2 & c_1 & c_0
 \end{array}
 \right]
 \left[
@@ -81,21 +87,19 @@ c_3 & c_2 & c_1 & c_0\\
 1 \\
 b_1\\
 b_2\\
-b_3\\
+b_3
 \end{array}
 \right]
-
 =
-
 \left[
 \begin{array}{c}
 a_0\\
 a_1\\
 a_2\\
-a_3\\
+a_3
 \end{array}
 \right]
-$$
+```
 
 Our final result is:
 
