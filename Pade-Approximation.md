@@ -12,7 +12,7 @@ $$
 f(0) + \frac{f'(a)}{1!} + ... \rightarrow \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}(x-a)^n
 $$
 
-We'll need $(M+N)$ terms total, so we use a seven-point central difference function to evaluate those (see [[numeric differentiation]]). You'll want to approximate the function around ($a=f_0$), the center of the transition point. Then, we can start to generate our approximant. Setting the approximant general form equal to the expansion we just made (we'll use $a_i$ and $b_i$ for the approximant coefficients, and $c_i$ as the Taylor coefficients), we obtain the following system of equations:
+We'll need $(M+N)$ terms total, so we use a seven-point central difference function to evaluate those (see [[numeric differentiation]]). You'll want to approximate the function around ($a=f_0$), the center of the transition point. (You'll also want to re-center the final polynomial around that point, see [[recenter polynomial]]). Then, we can start to generate our approximant. Setting the approximant general form equal to the expansion we just made (we'll use $a_i$ and $b_i$ for the approximant coefficients, and $c_i$ as the Taylor coefficients), we obtain the following system of equations:
 
 $$
 \begin{array}{ccl}
