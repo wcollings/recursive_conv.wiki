@@ -56,6 +56,23 @@ y_i[n] = w_i[n] + w_i^*[n]
 ```
 In our case, $y=v_L$ , and $x=\frac{d i_L}{dt}$
 
+# Data structures
+We need to store the following information:
+- Previous time steps
+- Previous state variable values at those time steps
+- Previous results (which likely are other state variables, so maybe this is the same as above?)
+
+Then for each convolution we need to run, we need:
+
+- The method of evaluating
+    - L needs actual convolution
+    - R is just a sum of some delta functions, and so doesn't need to run the integral
+    - Do we have a function pointer or something within the struct holding these?
+    - Do we just hard-code that into the API that it calls these two?
+- The parameters that each method relies on
+    - For R, that means the time steps and the scaling factors
+    - for L, that means the coefficients and roots
+ 
 # Questions
 - In the paper, $\Delta_n$ is only considered as a constant. If that's not the case (it's not for most actual simulators), what does that invalidate?
 	- Because $\Delta_n$ was a constant, the values of $\overrightarrow{q}$ were able to be calculated ahead of time as constants. Can we get away with just recalculating them at each time step instead? Is that a good enough compromise?
