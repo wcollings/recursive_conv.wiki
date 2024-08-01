@@ -108,15 +108,15 @@ H(s) = \frac{a_0+a_1s + a_2s^2 + a_3s^3}{b_0+b_1s+ b_2s^2 + b_3s^3 + b_4s^4}
 ```
 
 # 2-point Padé approxiants
-The method above works well if the function is relatively regular, however if if the function has more than one point at which the derivative changes, it's hard to capture that with a taylor expansion about a single point. For that, we can use a two-point Pade approximant instead. This is relatively simple, all that needs to change is the function you're trying to approximate. If original function was $f(x)$, and has a drastic change at both $x_0$ and $x_1$, then we can instead split this into:
+The method above works well if the function is relatively regular, however if if the function has more than one point at which the derivative changes, it's hard to capture that with a taylor expansion about a single point. For that, we can use a two-point Pade approximant instead. This is relatively simple, all that needs to change is the function you're trying to approximate. If original function was $f(s)$, and has a drastic change at both $s_0$ and $s_1$, then we can instead split this into:
 
 ```math
-g(x) = f(x_0) + (f(x)-f(x_0))
+g(s) = f(s_0) + (f(s)-f(s_0))
 ```
-and then create an approximant of $(f(x)-f(x_0))$ around the point $x_1$.
+and then create an approximant of $(f(s)-f(s_0))$ around the point $s_1$.
 
 Our final approximant will now be:
 
 ```math
-H(s) = f(x_0) + \frac{a_0+a_1s + a_2s^2 + a_3s^3}{b_0+b_1s+ b_2s^2 + b_3s^3 + b_4s^4}
+H(s) = f(s_0) + \frac{a_0+a_1s + a_2s^2 + a_3s^3}{b_0+b_1s+ b_2s^2 + b_3s^3 + b_4s^4}
 ```
