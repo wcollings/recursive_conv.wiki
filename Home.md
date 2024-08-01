@@ -4,7 +4,7 @@ Basic workflow is as follows:
 3. Init the solver
 4. At each time step:
    - take in the current state variables
-   - update the output state variables by means of [recursive convolution](SARA 1)
+   - update the output state variables by means of [recursive convolution](SARA-1)
    - cache results
    - return the results and wait for the next time step
 
