@@ -1,3 +1,4 @@
+This part of the workflow is mostly based off of [this paper](https://cmst.eu/wp-content/uploads/files/10.12921_cmst.2001.07.02.91-109_Blakiewicz.pdf).
 # Givens
 
 ## H(s)
