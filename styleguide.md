@@ -3,7 +3,7 @@
 This is by no means complete, but it looks nicer when we all agree on some standards. See the associated template file if something’s not clear
 
 # Functions
-- If the function takes no parameters, specify that. For example, `void doStuff(void)`
+- If the function takes no parameters, specify that. For example, `void do_stuff(void)`
 - If it takes more than 4 parameters, consider passing a struct instead
 - Function names should be in `snake_case`
 - Any function that relates to a struct needs to have the struct shortname on the front
@@ -14,7 +14,7 @@ This is by no means complete, but it looks nicer when we all agree on some stand
 - The opening curly brace of the function should be on the same line as the function name
 
 # Variables
-- No global variables!
+- No global variables! (as possible)
 - variables inside a struct that are for internal use only should be prepended by an underscore
 - Inside of a function, do as you like
 
